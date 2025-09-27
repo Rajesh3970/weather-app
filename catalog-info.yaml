@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: weather-app
+  description: Simple weather service returning static weather info
+  tags:
+    - python
+    - flask
+spec:
+  type: service
+  owner: team-dev
+  lifecycle: experimental
+  system: sample-apps
